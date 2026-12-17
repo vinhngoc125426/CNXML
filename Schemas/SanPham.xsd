@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="Ten">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="150"/>
+      <xs:pattern value=".*\S.*"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Ngan">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="255"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Dai">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="500"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Gia">
+    <xs:restriction base="xs:decimal">
+      <xs:minExclusive value="0"/>
+      <xs:totalDigits value="18"/>
+      <xs:fractionDigits value="2"/>
+      <xs:maxInclusive value="9999999999999999.99"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Ton">
+    <xs:restriction base="xs:int">
+      <xs:minInclusive value="0"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="SP">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="10"/>
+      <xs:pattern value="SP.*"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="NCC">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="10"/>
+      <xs:pattern value="NCC.*"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="DM">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="10"/>
+      <xs:pattern value="DM.*"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="DanhSachSanPham">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="SanPham" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaSanPham" type="SP"/>
+              <xs:element name="TenSanPham" type="Ten"/>
+              <xs:element name="MaDanhMuc" type="DM"/>
+              <xs:element name="MaNCC" type="NCC"/>
+              <xs:element name="GiaBan" type="Gia"/>
+              <xs:element name="GiaNhap" type="Gia"/>
+              <xs:element name="SoLuongTon" type="Ton"/>
+              <xs:element name="HinhAnh" type="Ngan" minOccurs="0"/>
+              <xs:element name="MoTa" type="Dai" minOccurs="0"/>
+              <xs:element name="NgayNhap" type="xs:dateTime" minOccurs="0"/>
+              <xs:element name="TrangThai" type="xs:boolean" minOccurs="0"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+    <xs:key name="DuyNhatMaSanPham">
+      <xs:selector xpath="SanPham"/>
+      <xs:field xpath="MaSanPham"/>
+    </xs:key>
+    <xs:unique name="DuyNhatTenSanPham">
+      <xs:selector xpath="SanPham"/>
+      <xs:field xpath="TenSanPham"/>
+    </xs:unique>
+  </xs:element>
+</xs:schema>

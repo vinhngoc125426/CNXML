@@ -1,0 +1,155 @@
+<?xml version="1.0" standalone="yes"?>
+<FruitShopData>
+  <xs:schema id="FruitShopData" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="FruitShopData" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="SanPham">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaSanPham" type="xs:string" minOccurs="0" />
+                <xs:element name="TenSanPham" type="xs:string" minOccurs="0" />
+                <xs:element name="MaDanhMuc" type="xs:string" minOccurs="0" />
+                <xs:element name="MaNCC" type="xs:string" minOccurs="0" />
+                <xs:element name="GiaBan" type="xs:decimal" minOccurs="0" />
+                <xs:element name="GiaNhap" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SoLuongTon" type="xs:int" minOccurs="0" />
+                <xs:element name="MoTa" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <SanPham>
+    <MaSanPham>SP001</MaSanPham>
+    <TenSanPham>Xoài cát Hòa Lộc (1kg)</TenSanPham>
+    <MaDanhMuc>DM001</MaDanhMuc>
+    <MaNCC>NCC004</MaNCC>
+    <GiaBan>65000.00</GiaBan>
+    <GiaNhap>50000.00</GiaNhap>
+    <SoLuongTon>198</SoLuongTon>
+    <MoTa>Xoài đặc sản Tiền Giang, ngọt thơm</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP002</MaSanPham>
+    <TenSanPham>Sầu riêng Ri6 (1kg)</TenSanPham>
+    <MaDanhMuc>DM001</MaDanhMuc>
+    <MaNCC>NCC004</MaNCC>
+    <GiaBan>120000.00</GiaBan>
+    <GiaNhap>95000.00</GiaNhap>
+    <SoLuongTon>100</SoLuongTon>
+    <MoTa>Sầu riêng Ri6 múi to, hạt lép</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP003</MaSanPham>
+    <TenSanPham>Bưởi da xanh (1kg)</TenSanPham>
+    <MaDanhMuc>DM001</MaDanhMuc>
+    <MaNCC>NCC001</MaNCC>
+    <GiaBan>45000.00</GiaBan>
+    <GiaNhap>35000.00</GiaNhap>
+    <SoLuongTon>150</SoLuongTon>
+    <MoTa>Bưởi da xanh không hạt</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP004</MaSanPham>
+    <TenSanPham>Táo Envy Mỹ (1kg)</TenSanPham>
+    <MaDanhMuc>DM002</MaDanhMuc>
+    <MaNCC>NCC002</MaNCC>
+    <GiaBan>89000.00</GiaBan>
+    <GiaNhap>70000.00</GiaNhap>
+    <SoLuongTon>80</SoLuongTon>
+    <MoTa>Táo Envy nhập khẩu từ Mỹ</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP005</MaSanPham>
+    <TenSanPham>Nho đen không hạt Mỹ (1kg)</TenSanPham>
+    <MaDanhMuc>DM002</MaDanhMuc>
+    <MaNCC>NCC002</MaNCC>
+    <GiaBan>159000.00</GiaBan>
+    <GiaNhap>130000.00</GiaNhap>
+    <SoLuongTon>60</SoLuongTon>
+    <MoTa>Nho đen Mỹ giòn ngọt, không hạt</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP006</MaSanPham>
+    <TenSanPham>Cherry Mỹ (0.5kg)</TenSanPham>
+    <MaDanhMuc>DM002</MaDanhMuc>
+    <MaNCC>NCC002</MaNCC>
+    <GiaBan>450000.00</GiaBan>
+    <GiaNhap>380000.00</GiaNhap>
+    <SoLuongTon>30</SoLuongTon>
+    <MoTa>Cherry đỏ nhập khẩu từ Mỹ</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP007</MaSanPham>
+    <TenSanPham>Dâu tây Đà Lạt (0.5kg)</TenSanPham>
+    <MaDanhMuc>DM003</MaDanhMuc>
+    <MaNCC>NCC003</MaNCC>
+    <GiaBan>120000.00</GiaBan>
+    <GiaNhap>95000.00</GiaNhap>
+    <SoLuongTon>40</SoLuongTon>
+    <MoTa>Dâu tây Đà Lạt tươi, size lớn</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP008</MaSanPham>
+    <TenSanPham>Vải thiều Lục Ngạn (1kg)</TenSanPham>
+    <MaDanhMuc>DM003</MaDanhMuc>
+    <MaNCC>NCC005</MaNCC>
+    <GiaBan>55000.00</GiaBan>
+    <GiaNhap>40000.00</GiaNhap>
+    <SoLuongTon>90</SoLuongTon>
+    <MoTa>Vải thiều đặc sản mùa hè</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP009</MaSanPham>
+    <TenSanPham>Mít sấy (0.5kg)</TenSanPham>
+    <MaDanhMuc>DM004</MaDanhMuc>
+    <MaNCC>NCC004</MaNCC>
+    <GiaBan>85000.00</GiaBan>
+    <GiaNhap>65000.00</GiaNhap>
+    <SoLuongTon>120</SoLuongTon>
+    <MoTa>Mít sấy giòn, không dầu</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP010</MaSanPham>
+    <TenSanPham>Xoài sấy (0.5kg)</TenSanPham>
+    <MaDanhMuc>DM004</MaDanhMuc>
+    <MaNCC>NCC004</MaNCC>
+    <GiaBan>75000.00</GiaBan>
+    <GiaNhap>58000.00</GiaNhap>
+    <SoLuongTon>100</SoLuongTon>
+    <MoTa>Xoài sấy dẻo tự nhiên</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP011</MaSanPham>
+    <TenSanPham>Kiwi New Zealand (1kg)</TenSanPham>
+    <MaDanhMuc>DM002</MaDanhMuc>
+    <MaNCC>NCC002</MaNCC>
+    <GiaBan>95000.00</GiaBan>
+    <GiaNhap>75000.00</GiaNhap>
+    <SoLuongTon>70</SoLuongTon>
+    <MoTa>Kiwi vàng nhập khẩu New Zealand</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP012</MaSanPham>
+    <TenSanPham>Giỏ trái cây quà tặng</TenSanPham>
+    <MaDanhMuc>DM005</MaDanhMuc>
+    <MaNCC>NCC003</MaNCC>
+    <GiaBan>350000.00</GiaBan>
+    <GiaNhap>280000.00</GiaNhap>
+    <SoLuongTon>60</SoLuongTon>
+    <MoTa>Giỏ trái cây tổng hợp cao cấp</MoTa>
+  </SanPham>
+	<SanPham>
+		<MaSanPham>SP013</MaSanPham>
+		<TenSanPham>Mãng cầu Xiêm (1kg)</TenSanPham>
+		<MaDanhMuc>DM001</MaDanhMuc>
+		<MaNCC>NCC001</MaNCC>
+		<GiaBan>70000</GiaBan>
+		<GiaNhap>50000</GiaNhap>
+		<SoLuongTon>45</SoLuongTon>
+		<MoTa>Mãng cầu xiêm đặc sản Tiền Giang</MoTa>
+	</SanPham>
+</FruitShopData>

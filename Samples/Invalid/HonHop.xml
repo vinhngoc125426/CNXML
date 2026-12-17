@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<DanhSachSanPham>
+  <SanPham>
+    <MaSanPham>SPDEMO01</MaSanPham>
+    <TenSanPham>Ổi &amp; lê &lt;túi "xanh"&gt;</TenSanPham>
+    <MaDanhMuc>DM001</MaDanhMuc>
+    <MaNCC>NCC004</MaNCC>
+    <GiaBan>68000.50</GiaBan>
+    <GiaNhap>50000.00</GiaNhap>
+    <SoLuongTon>12</SoLuongTon>
+    <MoTa>Hàng Việt · A &amp; B</MoTa>
+    <TrangThai>true</TrangThai>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP001</MaSanPham>
+    <TenSanPham>Xoài cát Hòa Lộc (1kg)</TenSanPham>
+    <MaDanhMuc>DM001</MaDanhMuc>
+    <MaNCC>NCC004</MaNCC>
+    <GiaBan>-1</GiaBan>
+    <GiaNhap>50000.00</GiaNhap>
+    <SoLuongTon>198</SoLuongTon>
+    <MoTa>Xoài đặc sản Tiền Giang, ngọt thơm</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SPDEMO99</MaSanPham>
+    <TenSanPham>Mơ</TenSanPham>
+    <MaDanhMuc>DM99999</MaDanhMuc>
+    <MaNCC>NCC004</MaNCC>
+    <GiaBan>65000.00</GiaBan>
+    <GiaNhap>50000.00</GiaNhap>
+    <SoLuongTon>198</SoLuongTon>
+    <MoTa>Xoài đặc sản Tiền Giang, ngọt thơm</MoTa>
+  </SanPham>
+</DanhSachSanPham>

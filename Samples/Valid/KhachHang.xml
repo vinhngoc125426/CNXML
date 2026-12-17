@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<DanhSachKhachHang>
+  <KhachHang>
+    <MaKhachHang>KHDEMO</MaKhachHang>
+    <HoTen>Nguyễn Minh</HoTen>
+    <SoDienThoai>0900000001</SoDienThoai>
+    <Email>minh@example.org</Email>
+  </KhachHang>
+</DanhSachKhachHang>

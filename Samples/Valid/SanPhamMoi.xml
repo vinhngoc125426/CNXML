@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<DanhSachSanPham>
+  <SanPham>
+    <MaSanPham>SPDEMO01</MaSanPham>
+    <TenSanPham>Ổi &amp; lê &lt;túi "xanh"&gt;</TenSanPham>
+    <MaDanhMuc>DM001</MaDanhMuc>
+    <MaNCC>NCC004</MaNCC>
+    <GiaBan>68000.50</GiaBan>
+    <GiaNhap>50000.00</GiaNhap>
+    <SoLuongTon>12</SoLuongTon>
+    <MoTa>Hàng Việt · A &amp; B</MoTa>
+    <TrangThai>true</TrangThai>
+  </SanPham>
+</DanhSachSanPham>

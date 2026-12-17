@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<DanhSachSanPham>
+  <SanPham>
+    <MaSanPham>SP001</MaSanPham>
+    <TenSanPham>Xoài cát Hòa Lộc (1kg)</TenSanPham>
+    <MaDanhMuc>DM001</MaDanhMuc>
+    <MaNCC>NCC004</MaNCC>
+    <GiaBan>65000.00</GiaBan>
+    <GiaNhap>50000.00</GiaNhap>
+    <SoLuongTon>198</SoLuongTon>
+    <MoTa>Xoài đặc sản Tiền Giang, ngọt thơm</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP002</MaSanPham>
+    <TenSanPham>Sầu riêng Ri6 (1kg)</TenSanPham>
+    <MaDanhMuc>DM001</MaDanhMuc>
+    <MaNCC>NCC004</MaNCC>
+    <GiaBan>120000.00</GiaBan>
+    <GiaNhap>95000.00</GiaNhap>
+    <SoLuongTon>100</SoLuongTon>
+    <MoTa>Sầu riêng Ri6 múi to, hạt lép</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP003</MaSanPham>
+    <TenSanPham>Bưởi da xanh (1kg)</TenSanPham>
+    <MaDanhMuc>DM001</MaDanhMuc>
+    <MaNCC>NCC001</MaNCC>
+    <GiaBan>45000.00</GiaBan>
+    <GiaNhap>35000.00</GiaNhap>
+    <SoLuongTon>150</SoLuongTon>
+    <MoTa>Bưởi da xanh không hạt</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP004</MaSanPham>
+    <TenSanPham>Táo Envy Mỹ (1kg)</TenSanPham>
+    <MaDanhMuc>DM002</MaDanhMuc>
+    <MaNCC>NCC002</MaNCC>
+    <GiaBan>89000.00</GiaBan>
+    <GiaNhap>70000.00</GiaNhap>
+    <SoLuongTon>80</SoLuongTon>
+    <MoTa>Táo Envy nhập khẩu từ Mỹ</MoTa>
+  </SanPham>
+  <SanPham>
+    <MaSanPham>SP005</MaSanPham>
+    <TenSanPham>Nho đen không hạt Mỹ (1kg)</TenSanPham>
+    <MaDanhMuc>DM002</MaDanhMuc>
+    <MaNCC>NCC002</MaNCC>
+    <GiaBan>159000.00</GiaBan>
+    <GiaNhap>130000.00</GiaNhap>
+    <SoLuongTon>60</SoLuongTon>
+    <MoTa>Nho đen Mỹ giòn ngọt, không hạt</MoTa>
+  </SanPham>
+</DanhSachSanPham>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<DanhSachSanPham>
+  <SanPham>
+    <MaSanPham>SP001</MaSanPham>
+    <TenSanPham>Xoài cát Hòa Lộc (1kg)</TenSanPham>
+    <MaDanhMuc>DM001</MaDanhMuc>
+    <MaNCC>NCC004</MaNCC>
+    <GiaBan>123</GiaBan>
+    <GiaNhap>50000.00</GiaNhap>
+    <SoLuongTon>198</SoLuongTon>
+    <MoTa>Xoài đặc sản Tiền Giang, ngọt thơm</MoTa>
+  </SanPham>
+</DanhSachSanPham>

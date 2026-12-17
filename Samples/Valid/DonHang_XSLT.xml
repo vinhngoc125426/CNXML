@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<DanhSachDonHang>
+  <DonHang>
+    <MaDonHang>DH001</MaDonHang>
+    <MaKhachHang>KH001</MaKhachHang>
+    <HoTen>Nguyễn Văn An</HoTen>
+    <SoDienThoai>0901234567</SoDienThoai>
+    <DiaChi>TP.HCM</DiaChi>
+    <NgayDat>2024-12-01T10:00:00</NgayDat>
+    <TongTien>215000.00</TongTien>
+    <TrangThai>DA_GIAO</TrangThai>
+    <GhiChu>Giao nhanh &amp; gọi trước</GhiChu>
+    <ChiTiet>
+      <ChiTietDonHang>
+        <MaSanPham>SP001</MaSanPham>
+        <TenSanPham>Xoài cát Hòa Lộc (1kg)</TenSanPham>
+        <SoLuong>2</SoLuong>
+        <DonGia>65000</DonGia>
+        <ThanhTien>130000</ThanhTien>
+      </ChiTietDonHang>
+      <ChiTietDonHang>
+        <MaSanPham>SP009</MaSanPham>
+        <TenSanPham>Mít sấy (0.5kg)</TenSanPham>
+        <SoLuong>1</SoLuong>
+        <DonGia>85000</DonGia>
+        <ThanhTien>85000</ThanhTien>
+      </ChiTietDonHang>
+    </ChiTiet>
+  </DonHang>
+  <DonHang>
+    <MaDonHang>DH002</MaDonHang>
+    <MaKhachHang>KH001</MaKhachHang>
+    <HoTen>Nguyễn Văn An</HoTen>
+    <SoDienThoai>0901234567</SoDienThoai>
+    <DiaChi>TP.HCM</DiaChi>
+    <NgayDat>2024-12-02T10:00:00</NgayDat>
+    <TongTien>215000.00</TongTien>
+    <TrangThai>CHO_XU_LY</TrangThai>
+    <GhiChu>Giao nhanh &amp; gọi trước</GhiChu>
+    <ChiTiet>
+      <ChiTietDonHang>
+        <MaSanPham>SP001</MaSanPham>
+        <TenSanPham>Xoài cát Hòa Lộc (1kg)</TenSanPham>
+        <SoLuong>2</SoLuong>
+        <DonGia>65000</DonGia>
+        <ThanhTien>130000</ThanhTien>
+      </ChiTietDonHang>
+      <ChiTietDonHang>
+        <MaSanPham>SP009</MaSanPham>
+        <TenSanPham>Mít sấy (0.5kg)</TenSanPham>
+        <SoLuong>1</SoLuong>
+        <DonGia>85000</DonGia>
+        <ThanhTien>85000</ThanhTien>
+      </ChiTietDonHang>
+    </ChiTiet>
+  </DonHang>
+  <DonHang>
+    <MaDonHang>DH003</MaDonHang>
+    <MaKhachHang>KH001</MaKhachHang>
+    <HoTen>Nguyễn Văn An</HoTen>
+    <SoDienThoai>0901234567</SoDienThoai>
+    <DiaChi>TP.HCM</DiaChi>
+    <NgayDat>2024-12-03T10:00:00</NgayDat>
+    <TongTien>215000.00</TongTien>
+    <TrangThai>DA_HUY</TrangThai>
+    <GhiChu>Giao nhanh &amp; gọi trước</GhiChu>
+    <ChiTiet>
+      <ChiTietDonHang>
+        <MaSanPham>SP001</MaSanPham>
+        <TenSanPham>Xoài cát Hòa Lộc (1kg)</TenSanPham>
+        <SoLuong>2</SoLuong>
+        <DonGia>65000</DonGia>
+        <ThanhTien>130000</ThanhTien>
+      </ChiTietDonHang>
+      <ChiTietDonHang>
+        <MaSanPham>SP009</MaSanPham>
+        <TenSanPham>Mít sấy (0.5kg)</TenSanPham>
+        <SoLuong>1</SoLuong>
+        <DonGia>85000</DonGia>
+        <ThanhTien>85000</ThanhTien>
+      </ChiTietDonHang>
+    </ChiTiet>
+  </DonHang>
+</DanhSachDonHang>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="Ten">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="150"/>
+      <xs:pattern value=".*\S.*"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="DienThoai">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[0-9]{9,11}"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Email">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="100"/>
+      <xs:pattern value="[^@\s]+@[^@\s]+\.[^@\s]+"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Ngan">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="255"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="NCC">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="10"/>
+      <xs:pattern value="NCC.*"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="DanhSachNhaCungCap">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="NhaCungCap" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaNCC" type="NCC"/>
+              <xs:element name="TenNCC" type="Ten"/>
+              <xs:element name="SoDienThoai" type="DienThoai"/>
+              <xs:element name="DiaChi" type="Ngan" minOccurs="0"/>
+              <xs:element name="Email" type="Email" minOccurs="0"/>
+              <xs:element name="TrangThai" type="xs:boolean" minOccurs="0"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+    <xs:key name="DuyNhatMaNCC">
+      <xs:selector xpath="NhaCungCap"/>
+      <xs:field xpath="MaNCC"/>
+    </xs:key>
+    <xs:unique name="DuyNhatSoDienThoai">
+      <xs:selector xpath="NhaCungCap"/>
+      <xs:field xpath="SoDienThoai"/>
+    </xs:unique>
+    <xs:unique name="DuyNhatEmail">
+      <xs:selector xpath="NhaCungCap"/>
+      <xs:field xpath="Email"/>
+    </xs:unique>
+  </xs:element>
+</xs:schema>

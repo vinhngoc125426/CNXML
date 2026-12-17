@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="Ten">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="100"/>
+      <xs:pattern value=".*\S.*"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Ngan">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="255"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="DM">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="10"/>
+      <xs:pattern value="DM.*"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="DanhSachDanhMuc">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="DanhMuc" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaDanhMuc" type="DM"/>
+              <xs:element name="TenDanhMuc" type="Ten"/>
+              <xs:element name="MoTa" type="Ngan" minOccurs="0"/>
+              <xs:element name="TrangThai" type="xs:boolean" minOccurs="0"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+    <xs:key name="DuyNhatMaDanhMuc">
+      <xs:selector xpath="DanhMuc"/>
+      <xs:field xpath="MaDanhMuc"/>
+    </xs:key>
+    <xs:unique name="DuyNhatTenDanhMuc">
+      <xs:selector xpath="DanhMuc"/>
+      <xs:field xpath="TenDanhMuc"/>
+    </xs:unique>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<DanhSachNhaCungCap>
+  <NhaCungCap>
+    <MaNCC>NCCDEMO</MaNCC>
+    <TenNCC>Vườn Việt</TenNCC>
+    <SoDienThoai>0900000002</SoDienThoai>
+    <Email>vuon@example.org</Email>
+  </NhaCungCap>
+</DanhSachNhaCungCap>
